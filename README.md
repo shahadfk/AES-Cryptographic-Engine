@@ -3,6 +3,7 @@ A custom Java implementation of the Advanced Encryption Standard (AES)
 supporting AES-128, AES-192, and AES-256. 
 The AES cipher is implemented from scratch without relying on external cryptographic libraries.
 
+
 ## Features
 - AES encryption and decryption implemented from scratch.
 - Custom Rijndael S-Box and inverse S-Box.
@@ -10,12 +11,6 @@ The AES cipher is implemented from scratch without relying on external cryptogra
 - AES key expansion and round transformations.
 - ECB, CBC, and CTR modes of operation.
 - PKCS#7 padding support for ECB and CBC.
-
-
-## Technologies
-- Java
-- Cryptography
-- Advanced Encryption Standard (AES)
 
 
 ## Project Structure
@@ -26,9 +21,5 @@ The AES cipher is implemented from scratch without relying on external cryptogra
 - RijndaelSBox.java – S-Box implementation.
 - Main.java – Execution and testing.
 
-## Running the Project
-1. Clone the repository.
-2. Open the project in IntelliJ IDEA.
-3. Run Main.java.
 
 
