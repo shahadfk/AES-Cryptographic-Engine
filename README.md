@@ -32,7 +32,3 @@ The AES cipher is implemented from scratch without relying on external cryptogra
 3. Run Main.java.
 
 
-## Disclaimer
-This project is intended for educational purposes
-and is not recommended for production cryptographic use.
-ECB mode is included for educational purposes and is not recommended for secure data encryption.
