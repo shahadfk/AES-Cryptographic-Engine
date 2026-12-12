@@ -27,10 +27,10 @@ public class Main {
 
     }
 
-    // ------------------------------------------------------------
-    // 1) Known-answer test (AES-128 block) - validates core AES + key schedule
+    
+    //  Known-answer test (AES-128 block) - validates core AES + key schedule
     // Vector: key=000102...0f, pt=001122...ff, ct=69c4e0...c55a (FIPS-197)
-    // ------------------------------------------------------------
+    
     private static void testKnownAnswer_AES128_Block() {
         AESCipher aes = new AESCipher();
 
@@ -48,9 +48,8 @@ public class Main {
         System.out.println("OK: Known-answer AES-128 block");
     }
 
-    // ------------------------------------------------------------
+    
     // 2) Random roundtrip for ECB/CBC/CTR across many lengths
-    // ------------------------------------------------------------
     private static void testRandomRoundtrip_AllModes() {
         AESCipher aes = new AESCipher();
 
@@ -81,11 +80,10 @@ public class Main {
         System.out.println("OK: Random roundtrip ECB/CBC/CTR");
     }
 
-    // ------------------------------------------------------------
+    
     // 3) Cross-check your output matches javax.crypto for each mode
     // ECB/CBC use PKCS5Padding (equivalent to PKCS7 for AES block size)
     // CTR uses NoPadding
-    // ------------------------------------------------------------
     private static void testCrossCheck_WithJava_AllModes() throws Exception {
         AESCipher aes = new AESCipher();
 
@@ -114,10 +112,9 @@ public class Main {
         System.out.println("OK: Cross-check with javax.crypto (ECB/CBC/CTR)");
     }
 
-    // ------------------------------------------------------------
+    
     // 4) Tamper behavior demo: CBC typically breaks padding; CTR flips plaintext bits
     // (Not a "pass/fail" on padding, but we verify output changes after tamper)
-    // ------------------------------------------------------------
     private static void testTamperBehavior_CBC_vs_CTR() {
         AESCipher aes = new AESCipher();
 
@@ -157,9 +154,8 @@ public class Main {
         System.out.println("OK: Tamper behavior (CBC/CTR) sanity");
     }
 
-    // ------------------------------------------------------------
+    
     // Helpers
-    // ------------------------------------------------------------
     private static byte[] jceEncrypt(String transformation, byte[] key, byte[] ivOrNc, byte[] msg) throws Exception {
         Cipher c = Cipher.getInstance(transformation);
         SecretKeySpec ks = new SecretKeySpec(key, "AES");
